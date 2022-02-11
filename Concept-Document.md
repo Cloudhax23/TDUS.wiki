@@ -1,9 +1,9 @@
 # CONTENTS
 [1. Game Overview](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#1-game-overview)
 [2. Game Features](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#2-game-features)
-[3. Game Features](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#3-platform-requirements)
+[3. Platform Requirements](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#3-platform-requirements)
 [4. Game Objectives](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#4-game-objectives)
-[5. Game Synopsis](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#4-game-synopsis)
+[5. Game Synopsis](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#5-game-synopsis)
 # 1. Game Overview
 * Title: Totally, Definitely, Useful Superpowers
 * Platform: PC Standalone 
@@ -22,7 +22,7 @@ Totally, Definitely, Useful Superpowers or TDUS, is a 3D offset-based video game
 * Fast-paced. Games last less than 30 minutes
 * Constant Action
 * Anything could go wrong...
-# 3. Platform Requirments
+# 3. Platform Requirements
 * GTX 970+ or AMD 400 series
 * Modern i7 or similar AMD CPU
 * 30GB of space
