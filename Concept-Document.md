@@ -1,5 +1,9 @@
 # CONTENTS
-[1. Game Overview](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document/_edit#1-game-overview)
+[1. Game Overview](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#1-game-overview)
+[2. Game Features](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#2-game-features)
+[3. Game Features](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#3-platform-requirements)
+[4. Game Objectives](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#4-game-objectives)
+[5. Game Synopsis](https://github.com/Cloudhax23/TDUS/wiki/Concept-Document#4-game-synopsis)
 # 1. Game Overview
 * Title: Totally, Definitely, Useful Superpowers
 * Platform: PC Standalone 
